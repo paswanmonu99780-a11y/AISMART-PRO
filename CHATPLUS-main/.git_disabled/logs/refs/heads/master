@@ -1,0 +1,5 @@
+0000000000000000000000000000000000000000 4fb5bfcd145ee32ed5746f9aba5c5940cffed036 PaswanMonu <paswanmonu99780@example.com> 1777038831 +0530	commit (initial): Initial commit for deployment
+4fb5bfcd145ee32ed5746f9aba5c5940cffed036 a57b66de29ed36e3d7a9963bf70b07a1ce3933ca PaswanMonu <paswanmonu99780@example.com> 1777039089 +0530	commit: Deployment ready: Render, Vercel, Netlify configs + production setup
+a57b66de29ed36e3d7a9963bf70b07a1ce3933ca b15dd377e6953402e06b2d5296a43ea07f766dc4 PaswanMonu <paswanmonu99780@example.com> 1777045664 +0530	commit: Ready for deployment - updated server, vercel config, and added features
+b15dd377e6953402e06b2d5296a43ea07f766dc4 c0aceab67e0a45504a1635ada270ea36b2af1e1a PaswanMonu <paswanmonu99780@example.com> 1777047470 +0530	commit: Add Docker, GitHub Actions, and Hugging Face deployment configs
+c0aceab67e0a45504a1635ada270ea36b2af1e1a 68644e26e58f7e9caedcb27c991876bfd68d38e0 PaswanMonu <paswanmonu99780@example.com> 1777047532 +0530	commit: Add deployment guide
